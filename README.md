@@ -189,7 +189,7 @@ You may use and modify this code for personal or educational purposes. See `LICE
 
 ---
 
-## ©️ Copyrights
+## ©️ Copyright
 
 © 2025 Prashanth Kumar G. All rights reserved.  
 Unauthorized commercial use or redistribution is prohibited without prior written consent.
